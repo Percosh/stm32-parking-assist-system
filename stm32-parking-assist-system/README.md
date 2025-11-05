@@ -53,7 +53,7 @@ Sistem HC-SR04 ile mesafeyi ölçer, OLED ekranda **“Mesafe: X cm”** bilgisi
 
 ## 📸 / 🎥 Çalışma Gösterimi
 
-- **Video** ():
+- **Video** (https://github.com/Percosh/stm32-parking-assist-system/releases/download/v1.0/stm32-parking-assist-system.mp4):
 
 ---
 
@@ -99,4 +99,5 @@ while (1)
 	      {
 	          HAL_GPIO_WritePin(BUZZER_GPIO_Port, BUZZER_Pin, GPIO_PIN_RESET);
 	      }
+
  }
